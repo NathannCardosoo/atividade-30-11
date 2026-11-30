@@ -1,0 +1,11 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+input, button {
+    padding: 10px;
+}
+#mensagem{
+    font-size: 20px;
+}

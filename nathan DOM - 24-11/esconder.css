@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#mensagem {
+    font-size: 24px;
+    transition: filter 0.5s;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+}

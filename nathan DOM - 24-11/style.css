@@ -1,0 +1,20 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+#quadrado1, #quadrado2{
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    display: inline-block;
+}
+#quadrado1{
+    background-color: blue;
+}
+#quadrado2{
+    background-color: yellow;
+}
+button{
+    padding: 12px;
+    cursor: pointer;
+}
